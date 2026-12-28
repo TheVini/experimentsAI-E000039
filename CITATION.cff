@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this experiment, please cite it as below."
+title: "E000039: Do alternative head layers cost more joules per sample than the dense head? Measured GPU energy of Walsh-Hadamard, ternary, max-plus and hybrid layers"
+type: dataset
+authors:
+  - family-names: "Gomes de Barros"
+    given-names: "Vinicius"
+    orcid: "https://orcid.org/0009-0008-5124-9603"
+version: "1.0.0"
+date-released: "2026-12-28"
+license: CC-BY-4.0
+repository-code: "https://github.com/TheVini/experimentsAI-E000039"
+identifiers:
+  - type: url
+    value: "https://huggingface.co/spaces/Vigomba/experimentsAI"
+    description: "Hugging Face Space listing all published experiments"
+abstract: "The layers studied in this repository (Walsh-Hadamard, ternary, max-plus) were compared with dense layers by accuracy, parameter count and operation count, never by energy. We measured the net GPU energy per sample of the two-layer head with each layer type on an RTX 3060 used by the measuring process alone (power read at 10 Hz, idle power subtracted, 10 interleaved rounds). Per training sample, relative to the dense head, the Walsh-Hadamard head cost 3.48 times [3.36, 3.60] the energy despite having 20 times fewer parameters, the ternary Walsh-Hadamard head 3.82 times, the max-plus head 105 times and the parallel dense+max-plus head 107 times; the ternary dense head cost 1.05 times [1.02, 1.08] and was 14% cheaper at inference."
+keywords:
+  - "energy"
+  - "GPU"
+  - "Walsh-Hadamard"
+  - "ternary"
+  - "max-plus"
+  - "measurement"

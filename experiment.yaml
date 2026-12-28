@@ -1,0 +1,177 @@
+id: E000039
+title: Do alternative head layers cost more joules per sample than the dense head? Measured GPU energy of Walsh-Hadamard,
+  ternary, max-plus and hybrid layers
+slug: gpu-energy-alt-layers
+status: concluded
+derived_from: E000013
+techniques:
+- GPU power sampling with nvidia-smi (10 Hz)
+- idle-power subtraction
+- interleaved randomised measurement windows
+- Walsh-Hadamard, ternary and max-plus layers
+- paired one-sided tests on log energy ratios with Holm
+references:
+- title: Walsh-Hadamard Variational Inference for Bayesian Deep Learning (arXiv:1905.11248), found in the 2026-12-28 search
+  url: https://arxiv.org/abs/1905.11248
+  reason: nvidia-smi power profiling of a Hadamard-based method, reported about 33% more energy-efficient through higher utilization,
+    in a Bayesian inference setting on another GPU; not a per-sample comparison of layer types
+- title: 'HTMA-Net: Towards Multiplication-Avoiding Neural Networks via Hadamard Transform and In-Memory Computing (arXiv:2509.23103),
+    found in the 2026-12-28 search'
+  url: https://arxiv.org/abs/2509.23103
+  reason: Hadamard layers counted in multiplications avoided for in-memory hardware, not measured GPU energy
+- title: 'Measuring the Energy Consumption and Efficiency of Deep Neural Networks: An Empirical Analysis and Design Recommendations
+    (arXiv:2403.08151), found in the 2026-12-28 search'
+  url: https://arxiv.org/abs/2403.08151
+  reason: measurement methodology for the energy of DNN training and inference on GPUs
+- title: 'Green AI: A Preliminary Empirical Study on Energy Consumption in DL Models Across Different Runtime Infrastructures
+    (arXiv:2402.13640), found in the 2026-12-28 search'
+  url: https://arxiv.org/abs/2402.13640
+  reason: idle GPU power measured and subtracted, as done here with shorter windows
+- title: E000002, E000007, E000013, E000014-r2 and E000001 (this repository)
+  url: https://github.com/TheVini/experimentsAI-E000013
+  reason: 'parents: accuracy and parameter counts of the layers; none measured energy'
+fields:
+- efficient neural networks
+- GPU energy measurement
+- structured and low-bit layers
+hypothesis:
+  h1: 'When the GPU is used by the measuring process only, the net energy per training sample (GPU power above idle, nvidia-smi
+    power.draw.instant at 10 Hz, bf16, batch 4096, 10 rounds, in a random order per round) of the two-layer head of E000002/E000013/E000014-r2
+    (128-256-256 plus a 10-way classifier) is more than 1.2 times that of the dense head for each of five alternatives: Walsh-Hadamard
+    layers, ternary dense layers, ternary Walsh-Hadamard layers, max-plus layers and the parallel dense+max-plus layers (paired
+    one-sided tests of H0 ''ratio <= 1.2'' on the log ratio, Holm over 5, alpha 0.05), although four of the five have fewer
+    parameters than the dense head.'
+  h0: At least one alternative costs at most 1.2 times the dense head in net training energy per sample, or the difference
+    is not shown.
+  preregistered_on: '2026-12-28'
+  preregistered_commit: 2ade1d38
+authors:
+- family-names: Gomes de Barros
+  given-names: Vinicius
+  orcid: https://orcid.org/0009-0008-5124-9603
+version: 1.0.0
+license:
+  code: MIT
+  text: CC-BY-4.0
+keywords:
+- energy
+- GPU
+- Walsh-Hadamard
+- ternary
+- max-plus
+- measurement
+pros:
+- Pre-registered protocol, GPU used by the measuring process alone, 10 rounds with the 12 windows in a random order and idle
+  windows around each round, paired ratios with tight intervals (about 3% wide at 3x, 4% at 100x), idle power measured (17.9
+  W) and gross energies reported
+- 'First measurement in this repository of the energy of the layers it has been proposing: parameter and operation counts
+  of E000002, E000013 and E000014-r2 are shown not to predict joules'
+- 'Separates the layers clearly: ternary in float costs the same as dense (1.05x), Walsh-Hadamard as a matmul 3 to 4 times,
+  max-plus about 100 times'
+cons:
+- The ratios are for these PyTorch implementations on one RTX 3060 (a Hadamard matmul, ternary in float, max-plus as a broadcast
+  of size batch x 256 x 256); fused kernels, a fast Walsh-Hadamard transform or integer hardware would change them
+- 'Head only, batch 4096, no CUDA graph: the dense head ran at 36% GPU utilization, so launch overhead is part of its measured
+  energy; power read at 10 Hz and averaged over 12 s windows'
+- The pre-registered text said four of the five alternatives have fewer parameters than dense; only the two Walsh-Hadamard
+  heads do; joules per accuracy is described, not measured, with the accuracies of other experiments
+potential_benefits: 'A measured warning that parameter count and analytic operation count are poor predictors of GPU energy
+  for these layers: the Walsh-Hadamard head with 20 times fewer parameters costs 3.5 times the energy of the dense head when
+  run as a matmul, and the max-plus layer about 100 times, while ternary weights in float are free; any claim of efficiency
+  for such layers needs a kernel that exploits the structure'
+conclusion: 'H1 is not supported: on an RTX 3060 used by the measuring process alone (idle 17.9 W), the net GPU energy per
+  training sample of the two-layer head (128-256-256 plus classifier, batch 4096, bf16, 10 interleaved rounds, paired) is
+  more than 1.2 times that of the dense head for four of the five alternatives but not for the ternary dense head: Walsh-Hadamard
+  3.48 times [3.36, 3.60], ternary Walsh-Hadamard 3.82 [3.66, 3.98], max-plus 105 [101, 109], parallel dense+max-plus 107
+  [103, 112] (Holm p < 1e-12), and ternary dense 1.05 [1.02, 1.08] (Holm p = 1). Net energy per training sample (microjoules):
+  dense 17.2, wht 59.8, dense_tern 18.1, wht_tern 65.6, tropical 1811, dense+tropical 1845. Parameters: 102 410 for dense,
+  ternary dense and max-plus, 5 130 for the two Walsh-Hadamard heads (20 times fewer) and 202 250 for the hybrid; so fewer
+  parameters did not mean fewer joules: the Walsh-Hadamard heads use 3 to 4 times the energy of the dense head, and the pre-registered
+  sentence that four of the five alternatives have fewer parameters than dense was wrong (only the two Walsh-Hadamard ones
+  do). Exploratory: for inference the ratios are 2.49 (wht), 0.86 (dense_tern, faster and 14% less energy than dense), 3.41
+  (wht_tern), 55 (tropical) and 56 (hybrid). Limits: these are PyTorch implementations (the Hadamard matrix as a matmul, ternary
+  in float, max-plus as a broadcast), one GPU, the head only at batch 4096 without CUDA graphs (GPU utilization 36% for dense,
+  so the cheap arms are partly launch-bound), power read at 10 Hz; the numbers say nothing about dedicated hardware.'
+abstract: The layers studied in this repository (Walsh-Hadamard, ternary, max-plus) were compared with dense layers by accuracy,
+  parameter count and operation count, never by energy. We measured the net GPU energy per sample of the two-layer head with
+  each layer type on an RTX 3060 used by the measuring process alone (power read at 10 Hz, idle power subtracted, 10 interleaved
+  rounds). Per training sample, relative to the dense head, the Walsh-Hadamard head cost 3.48 times [3.36, 3.60] the energy
+  despite having 20 times fewer parameters, the ternary Walsh-Hadamard head 3.82 times, the max-plus head 105 times and the
+  parallel dense+max-plus head 107 times; the ternary dense head cost 1.05 times [1.02, 1.08] and was 14% cheaper at inference.
+concluded_on: '2026-12-28'
+findings:
+- id: F-235
+  kind: mixed
+  statement: On an RTX 3060 used by the measuring process alone, the net training energy per sample of the two-layer head
+    relative to the dense head is 3.48 [3.36, 3.60] for the Walsh-Hadamard head (20 times fewer parameters), 3.82 for the
+    ternary Walsh-Hadamard head, 105 for the max-plus head and 107 for the dense+max-plus head (all more than 1.2, Holm p
+    < 1e-12), but 1.05 [1.02, 1.08] for the ternary dense head (not more than 1.2), so H1 is not supported and fewer parameters
+    did not mean fewer joules.
+- id: F-236
+  kind: exploratory
+  statement: At inference the energy ratios to the dense head are 2.49 (wht), 0.86 (ternary dense, 14% less energy and a lower
+    net energy than dense in this float implementation), 3.41 (wht_tern), 55 (max-plus) and 56 (hybrid); idle power was 17.9
+    W and the dense head ran at 36% GPU utilization, so for the cheap arms launch overhead is part of the energy (descriptive).
+ers:
+  conclusion:
+    date: '2026-12-28'
+    N: 2.0
+    E: 3.0
+    R: 2.5
+    trl: 3
+    A: 2.0
+    C: 3.0
+    justification:
+      N: 'The two 2026-12-28 searches (snippet-level) found a Walsh-Hadamard method profiled with nvidia-smi in a Bayesian
+        setting (arXiv:1905.11248), Hadamard layers counted in avoided multiplications for in-memory hardware (arXiv:2509.23103)
+        and general GPU energy measurement methods (arXiv:2403.08151, 2402.13640); none compares the measured GPU energy per
+        sample of Walsh-Hadamard, ternary and max-plus head layers with a dense head, though the measurement method is standard:
+        2.0.'
+      E: 'H1 is not confirmed and four of five alternatives are shown more costly by large factors: a protocol fixed in advance,
+        the GPU used by one process, 10 interleaved paired rounds with intervals 3 to 4% wide and idle power subtracted, on
+        one GPU, one batch size and PyTorch implementations whose speed decides the ratios, so 3.0.'
+      R: 'Pinned uv.lock, committed code and protocol, plan pushed before the first measurement (commit 2ade1d38); one-command
+        script, but the energy values depend on the GPU, the driver, clocks and temperature and need the GPU alone, so another
+        machine will give other joules; 00:42:35 of summed run time; no clean-clone run and no third-party reproduction: 2.5.'
+      T: 'TRL 3: laboratory measurement on one consumer GPU; no application.'
+      A: 'A direct practical warning for anyone choosing layers for GPU efficiency: parameter counts and operation counts
+        of these layers do not predict energy, and the naive implementations cost 3.5 to 105 times the dense head; narrowed
+        to a small head on one GPU: 2.0.'
+      C: 'Energy and efficiency of neural networks are a central 2025 and 2026 topic (both searches returned recent measurement
+        papers) and measured numbers for structured and tropical layers are asked for: 3.0.'
+    search_queries:
+    - measured GPU energy per sample alternative neural network layers Walsh-Hadamard ternary tropical versus dense nvidia-smi
+      power measurement fewer parameters
+    - GPU energy measurement methodology deep learning layers idle power subtraction repeated measurements parameter count
+      is a poor proxy for energy
+  last_commit:
+    date: '2026-12-28'
+    N: 2.0
+    E: 3.0
+    R: 2.5
+    trl: 3
+    A: 2.0
+    C: 3.0
+    justification:
+      N: 'The two 2026-12-28 searches (snippet-level) found a Walsh-Hadamard method profiled with nvidia-smi in a Bayesian
+        setting (arXiv:1905.11248), Hadamard layers counted in avoided multiplications for in-memory hardware (arXiv:2509.23103)
+        and general GPU energy measurement methods (arXiv:2403.08151, 2402.13640); none compares the measured GPU energy per
+        sample of Walsh-Hadamard, ternary and max-plus head layers with a dense head, though the measurement method is standard:
+        2.0.'
+      E: 'H1 is not confirmed and four of five alternatives are shown more costly by large factors: a protocol fixed in advance,
+        the GPU used by one process, 10 interleaved paired rounds with intervals 3 to 4% wide and idle power subtracted, on
+        one GPU, one batch size and PyTorch implementations whose speed decides the ratios, so 3.0.'
+      R: 'Pinned uv.lock, committed code and protocol, plan pushed before the first measurement (commit 2ade1d38); one-command
+        script, but the energy values depend on the GPU, the driver, clocks and temperature and need the GPU alone, so another
+        machine will give other joules; 00:42:35 of summed run time; no clean-clone run and no third-party reproduction: 2.5.'
+      T: 'TRL 3: laboratory measurement on one consumer GPU; no application.'
+      A: 'A direct practical warning for anyone choosing layers for GPU efficiency: parameter counts and operation counts
+        of these layers do not predict energy, and the naive implementations cost 3.5 to 105 times the dense head; narrowed
+        to a small head on one GPU: 2.0.'
+      C: 'Energy and efficiency of neural networks are a central 2025 and 2026 topic (both searches returned recent measurement
+        papers) and measured numbers for structured and tropical layers are asked for: 3.0.'
+    search_queries:
+    - measured GPU energy per sample alternative neural network layers Walsh-Hadamard ternary tropical versus dense nvidia-smi
+      power measurement fewer parameters
+    - GPU energy measurement methodology deep learning layers idle power subtraction repeated measurements parameter count
+      is a poor proxy for energy

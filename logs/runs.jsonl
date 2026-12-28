@@ -1,0 +1,2 @@
+{"name": "energy-run", "duration_s": 112.17524194717407, "start": "2026-12-28T14:30:42.816857+00:00", "gpu": "NVIDIA GeForce RTX 3060", "free_vram_mib_at_start": 11240, "total_vram_mib": 12288, "git_hash": "", "git_dirty": false, "end": "2026-12-28T14:32:35.003882+00:00"}
+{"name": "energy-run", "duration_s": 2443.505806207657, "start": "2026-12-28T15:38:38.809625+00:00", "gpu": "NVIDIA GeForce RTX 3060", "free_vram_mib_at_start": 11240, "total_vram_mib": 12288, "git_hash": "", "git_dirty": false, "end": "2026-12-28T16:19:22.324317+00:00"}

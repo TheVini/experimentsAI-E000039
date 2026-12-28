@@ -1,0 +1,17 @@
+# E000039 measurement protocol (fixed before the first measurement).
+# The GPU is used by this process only (checked before the run). Every round measures all 12 (arm, mode) windows in a random order, between two idle windows;
+# net energy per sample = (mean power in the window - mean of the two surrounding idle powers) x window length / samples processed.
+batch: 4096
+window_s: 12.0
+warmup_s: 3.0
+idle_s: 10.0
+cooldown_s: 2.0
+rounds: 10
+order_seed: 20261239
+arms:
+  dense:          "Linear(128,256)+BN+ReLU, Linear(256,256)+BN+ReLU, Linear(256,10) (reference)"
+  wht:            "D2 H D1 layers (fixed Walsh-Hadamard H as a matmul, learnable diagonals) in place of the two Linear layers"
+  dense_tern:     "dense with absmean-ternary weights and STE (E000007 quantizer), executed in float"
+  wht_tern:       "WHT layers with ternary diagonals (E000013)"
+  tropical:       "max-plus layers y_j = max_i(x_i + W_ji) in place of the two Linear layers (E000001)"
+  dense+tropical: "parallel residual layers relu(BN(Wx)) + BN(max-plus(x)) (E000014-r2)"

@@ -1,0 +1,1195 @@
+{
+ "batch": 4096,
+ "rounds": [
+  {
+   "round": 0,
+   "order": [
+    "dense+tropical:infer",
+    "tropical:infer",
+    "tropical:train",
+    "wht:infer",
+    "wht_tern:infer",
+    "dense:infer",
+    "dense+tropical:train",
+    "dense:train",
+    "wht:train",
+    "wht_tern:train",
+    "dense_tern:infer",
+    "dense_tern:train"
+   ],
+   "idle": [
+    14.414081632653064,
+    16.773979591836735
+   ],
+   "windows": {
+    "dense+tropical:infer": {
+     "seconds": 12.404846534016542,
+     "samples": 4833280,
+     "mean_power_w": 169.6211475409836,
+     "gross_joules": 2104.124304169679,
+     "util_pct": 100.0,
+     "params": 202250
+    },
+    "tropical:infer": {
+     "seconds": 12.601356023049448,
+     "samples": 4997120,
+     "mean_power_w": 169.8140650406504,
+     "gross_joules": 2139.8874912985107,
+     "util_pct": 100.0,
+     "params": 102410
+    },
+    "tropical:train": {
+     "seconds": 13.074711990950163,
+     "samples": 983040,
+     "mean_power_w": 155.55921875,
+     "gross_joules": 2033.8919826934646,
+     "util_pct": 100.0,
+     "params": 102410
+    },
+    "wht:infer": {
+     "seconds": 12.003947269986384,
+     "samples": 82657280,
+     "mean_power_w": 133.68316239316238,
+     "gross_joules": 1604.725632252548,
+     "util_pct": 83.66666666666667,
+     "params": 5130
+    },
+    "wht_tern:infer": {
+     "seconds": 12.001571413013153,
+     "samples": 40509440,
+     "mean_power_w": 98.7482905982906,
+     "gross_joules": 1185.1346615283599,
+     "util_pct": 49.034188034188034,
+     "params": 5130
+    },
+    "dense:infer": {
+     "seconds": 12.006152367976028,
+     "samples": 102236160,
+     "mean_power_w": 73.6470338983051,
+     "gross_joules": 884.2175104325465,
+     "util_pct": 36.855932203389834,
+     "params": 102410
+    },
+    "dense+tropical:train": {
+     "seconds": 12.586673026962671,
+     "samples": 942080,
+     "mean_power_w": 155.78300813008127,
+     "gross_joules": 1960.7897864900006,
+     "util_pct": 100.0,
+     "params": 202250
+    },
+    "dense:train": {
+     "seconds": 12.016634526022244,
+     "samples": 21463040,
+     "mean_power_w": 49.27974576271187,
+     "gross_joules": 592.1766943658018,
+     "util_pct": 35.559322033898304,
+     "params": 102410
+    },
+    "wht:train": {
+     "seconds": 12.01265357004013,
+     "samples": 17244160,
+     "mean_power_w": 102.23478632478631,
+     "gross_joules": 1228.111070926734,
+     "util_pct": 51.02564102564103,
+     "params": 5130
+    },
+    "wht_tern:train": {
+     "seconds": 12.02007643005345,
+     "samples": 13721600,
+     "mean_power_w": 90.9764406779661,
+     "gross_joules": 1093.5437702833763,
+     "util_pct": 43.29661016949152,
+     "params": 5130
+    },
+    "dense_tern:infer": {
+     "seconds": 12.004391996015329,
+     "samples": 68976640,
+     "mean_power_w": 49.35666666666666,
+     "gross_joules": 592.4967742833298,
+     "util_pct": 38.17948717948718,
+     "params": 102410
+    },
+    "dense_tern:train": {
+     "seconds": 12.019996105984319,
+     "samples": 17981440,
+     "mean_power_w": 43.71372881355932,
+     "gross_joules": 525.4388501170375,
+     "util_pct": 36.271186440677965,
+     "params": 102410
+    }
+   }
+  },
+  {
+   "round": 1,
+   "order": [
+    "wht:infer",
+    "wht_tern:infer",
+    "wht_tern:train",
+    "tropical:infer",
+    "dense:train",
+    "dense+tropical:infer",
+    "wht:train",
+    "dense_tern:infer",
+    "dense:infer",
+    "tropical:train",
+    "dense+tropical:train",
+    "dense_tern:train"
+   ],
+   "idle": [
+    15.727244897959183,
+    17.714081632653063
+   ],
+   "windows": {
+    "wht:infer": {
+     "seconds": 12.001743213972077,
+     "samples": 63119360,
+     "mean_power_w": 111.5464406779661,
+     "gross_joules": 1338.7517374495185,
+     "util_pct": 62.847457627118644,
+     "params": 5130
+    },
+    "wht_tern:infer": {
+     "seconds": 12.002641970000695,
+     "samples": 39075840,
+     "mean_power_w": 92.66153846153847,
+     "gross_joules": 1112.1832705432953,
+     "util_pct": 47.06837606837607,
+     "params": 5130
+    },
+    "wht_tern:train": {
+     "seconds": 12.011026656022295,
+     "samples": 13598720,
+     "mean_power_w": 91.88737288135594,
+     "gross_joules": 1103.6616850298265,
+     "util_pct": 42.83050847457627,
+     "params": 5130
+    },
+    "tropical:infer": {
+     "seconds": 12.599517296999693,
+     "samples": 4997120,
+     "mean_power_w": 169.8618699186992,
+     "gross_joules": 2140.1775681413624,
+     "util_pct": 100.0,
+     "params": 102410
+    },
+    "dense:train": {
+     "seconds": 12.020487667992711,
+     "samples": 20029440,
+     "mean_power_w": 46.70686440677967,
+     "gross_joules": 561.4392876123028,
+     "util_pct": 35.76271186440678,
+     "params": 102410
+    },
+    "dense+tropical:infer": {
+     "seconds": 12.403214474965353,
+     "samples": 4833280,
+     "mean_power_w": 169.72892561983474,
+     "gross_joules": 2105.1842670682518,
+     "util_pct": 100.0,
+     "params": 202250
+    },
+    "wht:train": {
+     "seconds": 12.02878899796633,
+     "samples": 18391040,
+     "mean_power_w": 106.45119658119657,
+     "gross_joules": 1280.4789822562484,
+     "util_pct": 54.27350427350427,
+     "params": 5130
+    },
+    "dense_tern:infer": {
+     "seconds": 12.003324833000079,
+     "samples": 54599680,
+     "mean_power_w": 46.44598290598291,
+     "gross_joules": 557.5062200084818,
+     "util_pct": 34.376068376068375,
+     "params": 102410
+    },
+    "dense:infer": {
+     "seconds": 12.000379051023629,
+     "samples": 111042560,
+     "mean_power_w": 83.89410256410258,
+     "gross_joules": 1006.7610309146843,
+     "util_pct": 36.863247863247864,
+     "params": 102410
+    },
+    "tropical:train": {
+     "seconds": 12.99586561898468,
+     "samples": 983040,
+     "mean_power_w": 155.09307086614177,
+     "gross_joules": 2015.5687074120465,
+     "util_pct": 100.0,
+     "params": 102410
+    },
+    "dense+tropical:train": {
+     "seconds": 12.654089519986883,
+     "samples": 942080,
+     "mean_power_w": 156.4619512195122,
+     "gross_joules": 1979.8835372035282,
+     "util_pct": 100.0,
+     "params": 202250
+    },
+    "dense_tern:train": {
+     "seconds": 12.00694073800696,
+     "samples": 19128320,
+     "mean_power_w": 47.90470085470085,
+     "gross_joules": 575.1889042343445,
+     "util_pct": 36.70940170940171,
+     "params": 102410
+    }
+   }
+  },
+  {
+   "round": 2,
+   "order": [
+    "dense:train",
+    "dense:infer",
+    "tropical:train",
+    "dense+tropical:infer",
+    "wht_tern:train",
+    "dense_tern:infer",
+    "dense+tropical:train",
+    "wht:train",
+    "tropical:infer",
+    "wht:infer",
+    "wht_tern:infer",
+    "dense_tern:train"
+   ],
+   "idle": [
+    16.70755102040816,
+    17.997938144329897
+   ],
+   "windows": {
+    "dense:train": {
+     "seconds": 12.012381554988679,
+     "samples": 22650880,
+     "mean_power_w": 49.73313559322035,
+     "gross_joules": 597.413400671751,
+     "util_pct": 36.771186440677965,
+     "params": 102410
+    },
+    "dense:infer": {
+     "seconds": 12.00121577695245,
+     "samples": 119767040,
+     "mean_power_w": 88.36307692307692,
+     "gross_joules": 1060.4643528692936,
+     "util_pct": 38.55555555555556,
+     "params": 102410
+    },
+    "tropical:train": {
+     "seconds": 13.016672550002113,
+     "samples": 983040,
+     "mean_power_w": 153.99,
+     "gross_joules": 2004.4374059748254,
+     "util_pct": 100.0,
+     "params": 102410
+    },
+    "dense+tropical:infer": {
+     "seconds": 12.349467718042433,
+     "samples": 4792320,
+     "mean_power_w": 169.77758333333333,
+     "gross_joules": 2096.662784622259,
+     "util_pct": 100.0,
+     "params": 202250
+    },
+    "wht_tern:train": {
+     "seconds": 12.023028749972582,
+     "samples": 12492800,
+     "mean_power_w": 91.21915254237287,
+     "gross_joules": 1096.7304935650836,
+     "util_pct": 39.720338983050844,
+     "params": 5130
+    },
+    "dense_tern:infer": {
+     "seconds": 12.004589688032866,
+     "samples": 55173120,
+     "mean_power_w": 44.04914529914528,
+     "gross_joules": 528.7919154247808,
+     "util_pct": 36.1025641025641,
+     "params": 102410
+    },
+    "dense+tropical:train": {
+     "seconds": 12.587399293959606,
+     "samples": 942080,
+     "mean_power_w": 154.66040322580642,
+     "gross_joules": 1946.7722503680238,
+     "util_pct": 99.98387096774194,
+     "params": 202250
+    },
+    "wht:train": {
+     "seconds": 12.02771637198748,
+     "samples": 17285120,
+     "mean_power_w": 103.45367521367523,
+     "gross_joules": 1244.311463109797,
+     "util_pct": 52.042735042735046,
+     "params": 5130
+    },
+    "tropical:infer": {
+     "seconds": 12.598314122995362,
+     "samples": 4956160,
+     "mean_power_w": 169.76975609756101,
+     "gross_joules": 2138.8127159013807,
+     "util_pct": 100.0,
+     "params": 102410
+    },
+    "wht:infer": {
+     "seconds": 12.002465593977831,
+     "samples": 76185600,
+     "mean_power_w": 129.56025641025641,
+     "gross_joules": 1555.0425199110484,
+     "util_pct": 77.19658119658119,
+     "params": 5130
+    },
+    "wht_tern:infer": {
+     "seconds": 12.011310941015836,
+     "samples": 39854080,
+     "mean_power_w": 98.61849557522125,
+     "gross_joules": 1184.5374148891767,
+     "util_pct": 48.45132743362832,
+     "params": 5130
+    },
+    "dense_tern:train": {
+     "seconds": 12.0163819520385,
+     "samples": 18513920,
+     "mean_power_w": 45.765,
+     "gross_joules": 549.929720035042,
+     "util_pct": 37.30508474576271,
+     "params": 102410
+    }
+   }
+  },
+  {
+   "round": 3,
+   "order": [
+    "dense+tropical:infer",
+    "dense:train",
+    "tropical:train",
+    "dense:infer",
+    "tropical:infer",
+    "dense_tern:train",
+    "dense_tern:infer",
+    "wht:infer",
+    "wht_tern:train",
+    "dense+tropical:train",
+    "wht_tern:infer",
+    "wht:train"
+   ],
+   "idle": [
+    16.293636363636363,
+    20.744183673469387
+   ],
+   "windows": {
+    "dense+tropical:infer": {
+     "seconds": 12.390892889990937,
+     "samples": 4833280,
+     "mean_power_w": 169.72336065573768,
+     "gross_joules": 2103.0239828145477,
+     "util_pct": 100.0,
+     "params": 202250
+    },
+    "dense:train": {
+     "seconds": 12.001491539995186,
+     "samples": 23388160,
+     "mean_power_w": 52.55161016949153,
+     "gross_joules": 630.6977048622776,
+     "util_pct": 37.067796610169495,
+     "params": 102410
+    },
+    "tropical:train": {
+     "seconds": 13.00662891898537,
+     "samples": 983040,
+     "mean_power_w": 154.48653543307086,
+     "gross_joules": 2009.3490393576376,
+     "util_pct": 100.0,
+     "params": 102410
+    },
+    "dense:infer": {
+     "seconds": 12.000980151002295,
+     "samples": 103997440,
+     "mean_power_w": 81.57940677966103,
+     "gross_joules": 979.0328414932541,
+     "util_pct": 35.38135593220339,
+     "params": 102410
+    },
+    "tropical:infer": {
+     "seconds": 12.589942828984931,
+     "samples": 4997120,
+     "mean_power_w": 169.72560975609758,
+     "gross_joules": 2136.835723443876,
+     "util_pct": 100.0,
+     "params": 102410
+    },
+    "dense_tern:train": {
+     "seconds": 12.00453680503415,
+     "samples": 19087360,
+     "mean_power_w": 48.02847457627119,
+     "gross_joules": 576.5595907404945,
+     "util_pct": 36.79661016949152,
+     "params": 102410
+    },
+    "dense_tern:infer": {
+     "seconds": 12.0039241759805,
+     "samples": 68157440,
+     "mean_power_w": 51.07661016949152,
+     "gross_joules": 613.1197556406908,
+     "util_pct": 37.09322033898305,
+     "params": 102410
+    },
+    "wht:infer": {
+     "seconds": 12.012528987950645,
+     "samples": 86384640,
+     "mean_power_w": 133.0975652173913,
+     "gross_joules": 1598.8383603995644,
+     "util_pct": 86.55652173913043,
+     "params": 5130
+    },
+    "wht_tern:train": {
+     "seconds": 12.03262423700653,
+     "samples": 12533760,
+     "mean_power_w": 83.17686440677967,
+     "gross_joules": 1000.8359546192229,
+     "util_pct": 40.347457627118644,
+     "params": 5130
+    },
+    "dense+tropical:train": {
+     "seconds": 12.572198843990918,
+     "samples": 942080,
+     "mean_power_w": 155.29853658536584,
+     "gross_joules": 1952.4440821320177,
+     "util_pct": 100.0,
+     "params": 202250
+    },
+    "wht_tern:infer": {
+     "seconds": 12.004574700025842,
+     "samples": 35553280,
+     "mean_power_w": 94.63149122807019,
+     "gross_joules": 1136.0108054222087,
+     "util_pct": 44.578947368421055,
+     "params": 5130
+    },
+    "wht:train": {
+     "seconds": 12.023324077017605,
+     "samples": 15851520,
+     "mean_power_w": 99.78567796610172,
+     "gross_joules": 1199.755544431356,
+     "util_pct": 47.271186440677965,
+     "params": 5130
+    }
+   }
+  },
+  {
+   "round": 4,
+   "order": [
+    "wht:train",
+    "wht:infer",
+    "tropical:infer",
+    "dense+tropical:train",
+    "tropical:train",
+    "dense+tropical:infer",
+    "dense:infer",
+    "wht_tern:infer",
+    "dense_tern:infer",
+    "dense_tern:train",
+    "dense:train",
+    "wht_tern:train"
+   ],
+   "idle": [
+    16.50755102040816,
+    19.762727272727272
+   ],
+   "windows": {
+    "wht:train": {
+     "seconds": 12.01552737300517,
+     "samples": 18513920,
+     "mean_power_w": 102.95889830508474,
+     "gross_joules": 1237.1054608792015,
+     "util_pct": 54.8728813559322,
+     "params": 5130
+    },
+    "wht:infer": {
+     "seconds": 12.003234474977944,
+     "samples": 67624960,
+     "mean_power_w": 118.10084745762711,
+     "gross_joules": 1417.592163727501,
+     "util_pct": 68.48305084745763,
+     "params": 5130
+    },
+    "tropical:infer": {
+     "seconds": 12.592495182994753,
+     "samples": 4997120,
+     "mean_power_w": 169.81146341463412,
+     "gross_joules": 2138.3500350660697,
+     "util_pct": 100.0,
+     "params": 102410
+    },
+    "dense+tropical:train": {
+     "seconds": 12.592565572995227,
+     "samples": 942080,
+     "mean_power_w": 157.2979674796748,
+     "gross_joules": 1980.7849699866758,
+     "util_pct": 99.9349593495935,
+     "params": 202250
+    },
+    "tropical:train": {
+     "seconds": 13.015689128020313,
+     "samples": 983040,
+     "mean_power_w": 157.6914960629921,
+     "gross_joules": 2052.463490888344,
+     "util_pct": 100.0,
+     "params": 102410
+    },
+    "dense+tropical:infer": {
+     "seconds": 12.400550190010108,
+     "samples": 4833280,
+     "mean_power_w": 169.7861157024793,
+     "gross_joules": 2105.441249335458,
+     "util_pct": 100.0,
+     "params": 202250
+    },
+    "dense:infer": {
+     "seconds": 12.003169186005834,
+     "samples": 125009920,
+     "mean_power_w": 97.02641025641026,
+     "gross_joules": 1164.624417818504,
+     "util_pct": 40.598290598290596,
+     "params": 102410
+    },
+    "wht_tern:infer": {
+     "seconds": 12.000813138030935,
+     "samples": 33300480,
+     "mean_power_w": 84.30965811965811,
+     "gross_joules": 1011.7844528252896,
+     "util_pct": 41.56410256410256,
+     "params": 5130
+    },
+    "dense_tern:infer": {
+     "seconds": 12.010085419984534,
+     "samples": 62382080,
+     "mean_power_w": 50.623644067796604,
+     "gross_joules": 607.9942895251305,
+     "util_pct": 34.932203389830505,
+     "params": 102410
+    },
+    "dense_tern:train": {
+     "seconds": 12.002102471946273,
+     "samples": 19210240,
+     "mean_power_w": 46.2656779661017,
+     "gross_joules": 555.2854078832194,
+     "util_pct": 37.28813559322034,
+     "params": 102410
+    },
+    "dense:train": {
+     "seconds": 12.018337969959248,
+     "samples": 22159360,
+     "mean_power_w": 48.48059322033897,
+     "gross_joules": 582.6561543061487,
+     "util_pct": 36.771186440677965,
+     "params": 102410
+    },
+    "wht_tern:train": {
+     "seconds": 12.00806271500187,
+     "samples": 13762560,
+     "mean_power_w": 91.73547008547007,
+     "gross_joules": 1101.5652779765026,
+     "util_pct": 44.23931623931624,
+     "params": 5130
+    }
+   }
+  },
+  {
+   "round": 5,
+   "order": [
+    "dense:train",
+    "dense:infer",
+    "dense_tern:train",
+    "wht:infer",
+    "tropical:infer",
+    "dense+tropical:train",
+    "wht_tern:infer",
+    "tropical:train",
+    "wht:train",
+    "dense+tropical:infer",
+    "dense_tern:infer",
+    "wht_tern:train"
+   ],
+   "idle": [
+    15.862959183673466,
+    21.13295918367347
+   ],
+   "windows": {
+    "dense:train": {
+     "seconds": 12.020436054037418,
+     "samples": 21012480,
+     "mean_power_w": 45.98737288135593,
+     "gross_joules": 552.7882750135135,
+     "util_pct": 36.88135593220339,
+     "params": 102410
+    },
+    "dense:infer": {
+     "seconds": 12.00063704396598,
+     "samples": 105021440,
+     "mean_power_w": 80.7209401709402,
+     "gross_joules": 968.7027048391465,
+     "util_pct": 34.35042735042735,
+     "params": 102410
+    },
+    "dense_tern:train": {
+     "seconds": 12.031256430025678,
+     "samples": 18391040,
+     "mean_power_w": 43.79262711864407,
+     "gross_joules": 526.8803266089034,
+     "util_pct": 36.69491525423729,
+     "params": 102410
+    },
+    "wht:infer": {
+     "seconds": 12.012920950015541,
+     "samples": 79708160,
+     "mean_power_w": 125.24428571428572,
+     "gross_joules": 1504.5497037268751,
+     "util_pct": 79.52678571428571,
+     "params": 5130
+    },
+    "tropical:infer": {
+     "seconds": 12.589292913035024,
+     "samples": 4997120,
+     "mean_power_w": 169.86398373983744,
+     "gross_joules": 2138.467446675832,
+     "util_pct": 100.0,
+     "params": 102410
+    },
+    "dense+tropical:train": {
+     "seconds": 12.575830581015907,
+     "samples": 942080,
+     "mean_power_w": 156.4540650406504,
+     "gross_joules": 1967.5398156624628,
+     "util_pct": 100.0,
+     "params": 202250
+    },
+    "wht_tern:infer": {
+     "seconds": 12.001279732969124,
+     "samples": 29859840,
+     "mean_power_w": 81.36661016949152,
+     "gross_joules": 976.503449567518,
+     "util_pct": 38.36440677966102,
+     "params": 5130
+    },
+    "tropical:train": {
+     "seconds": 13.01078959897859,
+     "samples": 983040,
+     "mean_power_w": 156.16929133858267,
+     "gross_joules": 2031.8857914278885,
+     "util_pct": 100.0,
+     "params": 102410
+    },
+    "wht:train": {
+     "seconds": 12.015715391025878,
+     "samples": 18677760,
+     "mean_power_w": 107.54333333333332,
+     "gross_joules": 1292.2100855355595,
+     "util_pct": 55.572649572649574,
+     "params": 5130
+    },
+    "dense+tropical:infer": {
+     "seconds": 12.400593672005925,
+     "samples": 4833280,
+     "mean_power_w": 169.6799173553719,
+     "gross_joules": 2104.1317094235133,
+     "util_pct": 99.98347107438016,
+     "params": 202250
+    },
+    "dense_tern:infer": {
+     "seconds": 12.004771031963173,
+     "samples": 59842560,
+     "mean_power_w": 49.76923076923077,
+     "gross_joules": 597.4682198215518,
+     "util_pct": 34.41025641025641,
+     "params": 102410
+    },
+    "wht_tern:train": {
+     "seconds": 12.015479414025322,
+     "samples": 14376960,
+     "mean_power_w": 95.32401709401712,
+     "gross_joules": 1145.3637650553605,
+     "util_pct": 45.92307692307692,
+     "params": 5130
+    }
+   }
+  },
+  {
+   "round": 6,
+   "order": [
+    "wht_tern:train",
+    "tropical:train",
+    "dense+tropical:train",
+    "dense_tern:infer",
+    "wht_tern:infer",
+    "wht:infer",
+    "wht:train",
+    "tropical:infer",
+    "dense_tern:train",
+    "dense+tropical:infer",
+    "dense:train",
+    "dense:infer"
+   ],
+   "idle": [
+    16.393673469387753,
+    18.84183673469388
+   ],
+   "windows": {
+    "wht_tern:train": {
+     "seconds": 12.003563178994227,
+     "samples": 12492800,
+     "mean_power_w": 85.55786324786324,
+     "gross_joules": 1026.9992169554746,
+     "util_pct": 40.111111111111114,
+     "params": 5130
+    },
+    "tropical:train": {
+     "seconds": 13.00144529499812,
+     "samples": 983040,
+     "mean_power_w": 153.643046875,
+     "gross_joules": 1997.5816689021447,
+     "util_pct": 100.0,
+     "params": 102410
+    },
+    "dense+tropical:train": {
+     "seconds": 12.584868312987965,
+     "samples": 942080,
+     "mean_power_w": 156.21357723577236,
+     "gross_joules": 1965.9272982129696,
+     "util_pct": 99.98373983739837,
+     "params": 202250
+    },
+    "dense_tern:infer": {
+     "seconds": 12.001704733003862,
+     "samples": 68362240,
+     "mean_power_w": 50.756379310344826,
+     "gross_joules": 609.1630777991048,
+     "util_pct": 38.16379310344828,
+     "params": 102410
+    },
+    "wht_tern:infer": {
+     "seconds": 12.007781974039972,
+     "samples": 33013760,
+     "mean_power_w": 84.76858407079646,
+     "gross_joules": 1017.8826757702017,
+     "util_pct": 40.176991150442475,
+     "params": 5130
+    },
+    "wht:infer": {
+     "seconds": 12.000560581043828,
+     "samples": 78888960,
+     "mean_power_w": 128.44863247863245,
+     "gross_joules": 1541.4555956120626,
+     "util_pct": 80.08547008547009,
+     "params": 5130
+    },
+    "wht:train": {
+     "seconds": 12.004017465980724,
+     "samples": 15441920,
+     "mean_power_w": 98.38008474576272,
+     "gross_joules": 1180.9562555927994,
+     "util_pct": 46.347457627118644,
+     "params": 5130
+    },
+    "tropical:infer": {
+     "seconds": 12.591515460982919,
+     "samples": 4997120,
+     "mean_power_w": 169.88475806451612,
+     "gross_joules": 2139.1065577546974,
+     "util_pct": 100.0,
+     "params": 102410
+    },
+    "dense_tern:train": {
+     "seconds": 12.007913609035313,
+     "samples": 19824640,
+     "mean_power_w": 47.67593220338983,
+     "gross_joules": 572.4884751285297,
+     "util_pct": 37.88135593220339,
+     "params": 102410
+    },
+    "dense+tropical:infer": {
+     "seconds": 12.400027038005646,
+     "samples": 4833280,
+     "mean_power_w": 169.7498360655738,
+     "gross_joules": 2104.902556910141,
+     "util_pct": 100.0,
+     "params": 202250
+    },
+    "dense:train": {
+     "seconds": 12.015143132011872,
+     "samples": 22937600,
+     "mean_power_w": 51.446016949152536,
+     "gross_joules": 618.1312572159765,
+     "util_pct": 36.83050847457627,
+     "params": 102410
+    },
+    "dense:infer": {
+     "seconds": 12.003846940991934,
+     "samples": 76472320,
+     "mean_power_w": 52.979830508474585,
+     "gross_joules": 635.9617763834239,
+     "util_pct": 31.720338983050848,
+     "params": 102410
+    }
+   }
+  },
+  {
+   "round": 7,
+   "order": [
+    "tropical:train",
+    "dense_tern:infer",
+    "dense:train",
+    "wht_tern:train",
+    "wht:infer",
+    "dense:infer",
+    "dense+tropical:infer",
+    "dense_tern:train",
+    "wht_tern:infer",
+    "tropical:infer",
+    "dense+tropical:train",
+    "wht:train"
+   ],
+   "idle": [
+    16.076122448979593,
+    22.2884693877551
+   ],
+   "windows": {
+    "tropical:train": {
+     "seconds": 12.999560397991445,
+     "samples": 983040,
+     "mean_power_w": 152.43905511811025,
+     "gross_joules": 1981.6407040206211,
+     "util_pct": 100.0,
+     "params": 102410
+    },
+    "dense_tern:infer": {
+     "seconds": 12.018798349017743,
+     "samples": 49684480,
+     "mean_power_w": 43.39427350427351,
+     "gross_joules": 521.5470227499868,
+     "util_pct": 31.914529914529915,
+     "params": 102410
+    },
+    "dense:train": {
+     "seconds": 12.015810546989087,
+     "samples": 19456000,
+     "mean_power_w": 45.17406779661017,
+     "gross_joules": 542.8030402809085,
+     "util_pct": 35.42372881355932,
+     "params": 102410
+    },
+    "wht_tern:train": {
+     "seconds": 12.00463712302735,
+     "samples": 13762560,
+     "mean_power_w": 91.39516949152542,
+     "gross_joules": 1097.165844543343,
+     "util_pct": 44.25423728813559,
+     "params": 5130
+    },
+    "wht:infer": {
+     "seconds": 12.008423631021287,
+     "samples": 68034560,
+     "mean_power_w": 117.93743589743589,
+     "gross_joules": 1416.2426922128275,
+     "util_pct": 69.2991452991453,
+     "params": 5130
+    },
+    "dense:infer": {
+     "seconds": 12.00306985003408,
+     "samples": 100188160,
+     "mean_power_w": 77.1857264957265,
+     "gross_joules": 926.4656665538314,
+     "util_pct": 35.0940170940171,
+     "params": 102410
+    },
+    "dense+tropical:infer": {
+     "seconds": 12.395093864994124,
+     "samples": 4833280,
+     "mean_power_w": 169.74049180327867,
+     "gross_joules": 2103.9493285919048,
+     "util_pct": 99.98360655737704,
+     "params": 202250
+    },
+    "dense_tern:train": {
+     "seconds": 12.008126676955726,
+     "samples": 17694720,
+     "mean_power_w": 45.634661016949146,
+     "gross_joules": 547.9867903514586,
+     "util_pct": 35.24576271186441,
+     "params": 102410
+    },
+    "wht_tern:infer": {
+     "seconds": 12.010836611036211,
+     "samples": 38338560,
+     "mean_power_w": 91.37097345132743,
+     "gross_joules": 1097.4418331152212,
+     "util_pct": 47.39823008849557,
+     "params": 5130
+    },
+    "tropical:infer": {
+     "seconds": 12.589144036988728,
+     "samples": 4997120,
+     "mean_power_w": 169.8471544715447,
+     "gross_joules": 2138.2302919149506,
+     "util_pct": 100.0,
+     "params": 102410
+    },
+    "dense+tropical:train": {
+     "seconds": 12.58792091498617,
+     "samples": 942080,
+     "mean_power_w": 157.12349593495935,
+     "gross_joules": 1977.8581407154195,
+     "util_pct": 99.98373983739837,
+     "params": 202250
+    },
+    "wht:train": {
+     "seconds": 12.02673900796799,
+     "samples": 17448960,
+     "mean_power_w": 104.95788135593222,
+     "gross_joules": 1262.3010458970662,
+     "util_pct": 51.70338983050848,
+     "params": 5130
+    }
+   }
+  },
+  {
+   "round": 8,
+   "order": [
+    "wht_tern:infer",
+    "tropical:infer",
+    "dense:infer",
+    "dense:train",
+    "wht:train",
+    "dense_tern:train",
+    "tropical:train",
+    "wht:infer",
+    "dense_tern:infer",
+    "wht_tern:train",
+    "dense+tropical:train",
+    "dense+tropical:infer"
+   ],
+   "idle": [
+    16.83295918367347,
+    20.10683673469388
+   ],
+   "windows": {
+    "wht_tern:infer": {
+     "seconds": 12.010592813021503,
+     "samples": 23019520,
+     "mean_power_w": 58.53483050847457,
+     "gross_joules": 703.0380146165165,
+     "util_pct": 32.92372881355932,
+     "params": 5130
+    },
+    "tropical:infer": {
+     "seconds": 12.586239042051602,
+     "samples": 4997120,
+     "mean_power_w": 169.66910569105693,
+     "gross_joules": 2135.49592227876,
+     "util_pct": 100.0,
+     "params": 102410
+    },
+    "dense:infer": {
+     "seconds": 12.000112379027996,
+     "samples": 113295360,
+     "mean_power_w": 81.35470085470084,
+     "gross_joules": 976.265552818615,
+     "util_pct": 38.41880341880342,
+     "params": 102410
+    },
+    "dense:train": {
+     "seconds": 12.016110557015054,
+     "samples": 24330240,
+     "mean_power_w": 54.58516949152542,
+     "gross_joules": 655.9014313835746,
+     "util_pct": 37.66101694915254,
+     "params": 102410
+    },
+    "wht:train": {
+     "seconds": 12.004414916969836,
+     "samples": 15114240,
+     "mean_power_w": 95.564406779661,
+     "gross_joules": 1147.1947902771358,
+     "util_pct": 44.71186440677966,
+     "params": 5130
+    },
+    "dense_tern:train": {
+     "seconds": 12.011721031041816,
+     "samples": 19210240,
+     "mean_power_w": 46.808898305084746,
+     "gross_joules": 562.2554282110841,
+     "util_pct": 36.347457627118644,
+     "params": 102410
+    },
+    "tropical:train": {
+     "seconds": 13.000688403961249,
+     "samples": 983040,
+     "mean_power_w": 153.715905511811,
+     "gross_joules": 1998.4125902918042,
+     "util_pct": 100.0,
+     "params": 102410
+    },
+    "wht:infer": {
+     "seconds": 12.004247322038282,
+     "samples": 63651840,
+     "mean_power_w": 113.97174311926605,
+     "gross_joules": 1368.1449921274846,
+     "util_pct": 61.87155963302752,
+     "params": 5130
+    },
+    "dense_tern:infer": {
+     "seconds": 12.006214630033355,
+     "samples": 62464000,
+     "mean_power_w": 48.482991452991456,
+     "gross_joules": 582.0972012906882,
+     "util_pct": 36.282051282051285,
+     "params": 102410
+    },
+    "wht_tern:train": {
+     "seconds": 12.001101639005356,
+     "samples": 13352960,
+     "mean_power_w": 91.7684745762712,
+     "gross_joules": 1101.3227906463096,
+     "util_pct": 42.97457627118644,
+     "params": 5130
+    },
+    "dense+tropical:train": {
+     "seconds": 12.583022687002085,
+     "samples": 942080,
+     "mean_power_w": 154.87951219512195,
+     "gross_joules": 1948.8524157030356,
+     "util_pct": 99.98373983739837,
+     "params": 202250
+    },
+    "dense+tropical:infer": {
+     "seconds": 12.40323279198492,
+     "samples": 4833280,
+     "mean_power_w": 169.75495867768598,
+     "gross_joules": 2105.5102700731195,
+     "util_pct": 100.0,
+     "params": 202250
+    }
+   }
+  },
+  {
+   "round": 9,
+   "order": [
+    "tropical:train",
+    "dense:infer",
+    "dense_tern:train",
+    "tropical:infer",
+    "wht:train",
+    "dense+tropical:infer",
+    "dense_tern:infer",
+    "dense:train",
+    "wht_tern:infer",
+    "wht:infer",
+    "wht_tern:train",
+    "dense+tropical:train"
+   ],
+   "idle": [
+    16.958877551020407,
+    20.282653061224494
+   ],
+   "windows": {
+    "tropical:train": {
+     "seconds": 13.001452711003367,
+     "samples": 983040,
+     "mean_power_w": 154.00629921259844,
+     "gross_joules": 2002.3056164092336,
+     "util_pct": 100.0,
+     "params": 102410
+    },
+    "dense:infer": {
+     "seconds": 12.002005209971685,
+     "samples": 107806720,
+     "mean_power_w": 81.2977966101695,
+     "gross_joules": 975.7365784744727,
+     "util_pct": 35.567796610169495,
+     "params": 102410
+    },
+    "dense_tern:train": {
+     "seconds": 12.01179293898167,
+     "samples": 19415040,
+     "mean_power_w": 46.6072033898305,
+     "gross_joules": 559.8360765836486,
+     "util_pct": 36.44915254237288,
+     "params": 102410
+    },
+    "tropical:infer": {
+     "seconds": 12.588905717013404,
+     "samples": 4997120,
+     "mean_power_w": 169.71747967479678,
+     "gross_joules": 2136.5573501551553,
+     "util_pct": 100.0,
+     "params": 102410
+    },
+    "wht:train": {
+     "seconds": 12.016194743977394,
+     "samples": 15564800,
+     "mean_power_w": 99.0311111111111,
+     "gross_joules": 1189.9771168235745,
+     "util_pct": 46.0,
+     "params": 5130
+    },
+    "dense+tropical:infer": {
+     "seconds": 12.395829907967709,
+     "samples": 4833280,
+     "mean_power_w": 169.76851239669423,
+     "gross_joules": 2104.4216033981293,
+     "util_pct": 100.0,
+     "params": 202250
+    },
+    "dense_tern:infer": {
+     "seconds": 12.006789475039113,
+     "samples": 71680000,
+     "mean_power_w": 51.0751282051282,
+     "gross_joules": 613.2483117696066,
+     "util_pct": 39.41025641025641,
+     "params": 102410
+    },
+    "dense:train": {
+     "seconds": 12.012934114027303,
+     "samples": 23838720,
+     "mean_power_w": 52.08898305084746,
+     "gross_joules": 625.7415214565154,
+     "util_pct": 37.73728813559322,
+     "params": 102410
+    },
+    "wht_tern:infer": {
+     "seconds": 12.00251710799057,
+     "samples": 44113920,
+     "mean_power_w": 96.01675675675679,
+     "gross_joules": 1152.4427656267426,
+     "util_pct": 53.0,
+     "params": 5130
+    },
+    "wht:infer": {
+     "seconds": 12.007343953999225,
+     "samples": 71352320,
+     "mean_power_w": 121.15427350427353,
+     "gross_joules": 1454.7410334627073,
+     "util_pct": 71.21367521367522,
+     "params": 5130
+    },
+    "wht_tern:train": {
+     "seconds": 12.020300109987147,
+     "samples": 12328960,
+     "mean_power_w": 88.52222222222223,
+     "gross_joules": 1064.0636775140845,
+     "util_pct": 39.034188034188034,
+     "params": 5130
+    },
+    "dense+tropical:train": {
+     "seconds": 12.584217138006352,
+     "samples": 942080,
+     "mean_power_w": 155.30634146341464,
+     "gross_joules": 1954.408723884969,
+     "util_pct": 100.0,
+     "params": 202250
+    }
+   }
+  }
+ ]
+}
